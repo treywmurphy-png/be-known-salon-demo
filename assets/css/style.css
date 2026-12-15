@@ -1,7 +1,7 @@
 @font-face{font-family:"Cormorant";src:url(../fonts/CormorantGaramond.woff2) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Cormorant";src:url(../fonts/CormorantGaramond-Italic.woff2) format("woff2");font-style:italic;font-display:swap}
 @font-face{font-family:"Manrope";src:url(../fonts/Manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--cream:#faf6f2;--cream2:#f2ebe4;--blush:#ecdfd6;--ink:#1b1715;--ink2:#4a423d;--muted:#7d726b;--line:#e3d8cf;--esp:#2a211d;--accent:#8a6a58;--serif:"Cormorant",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,sans-serif}
+:root{--cream:#faf6f2;--cream2:#f2ebe4;--blush:#ecdfd6;--ink:#1b1715;--ink2:#4a423d;--muted:#7d726b;--line:#e3d8cf;--esp:#2a211d;--accent:#8a6a58;--serif:"Playfair Display",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.65 var(--sans);padding-bottom:68px}
 img{max-width:100%;display:block}a{color:inherit}
