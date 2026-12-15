@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stylists &amp; Booking · Be Known Salon</title><meta name="description" content="Meet the stylists at Be Known Salon in Lebanon, KY and book with the stylist you choose.">
+<link rel="icon" href="assets/img/favicon.png"><link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+<header class="hd"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Be Known Salon home"><img src="assets/img/logo.png" alt="Be Known Salon" width="394" height="182"></a>
+<nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="stylists.html" aria-current="page">Stylists</a><a href="products.html">Products</a><a class="btn btn-dark btn-sm" href="stylists.html#book">Book</a></nav>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+</div><nav class="mnav" id="mnav" aria-label="Mobile"><a href="index.html">Home</a><a href="services.html">Services</a><a href="stylists.html" aria-current="page">Stylists</a><a href="products.html">Products</a><a href="stylists.html#book">Book an appointment</a></nav></header>
+
+<!-- Stylist names (Cheyenne, Delaney, Courtney, Brooke, Jessica) are taken from public reviews and need to be confirmed with the owner. Specialties are placeholders. -->
+<section class="phead"><div class="wrap"><p class="eyebrow">Our team</p><h1>Stylists</h1><p class="lede" style="margin-inline:auto">Choose your stylist and book with them directly.</p></div></section>
+<section><div class="wrap"><div class="sty-grid" style="margin-top:0"><article class="sty"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>C</b></div><h3>Cheyenne</h3><p class="spec">Cuts · Color</p><p class="ph-note">Specialty placeholder</p><a class="btn btn-dark btn-sm" href="stylists.html?stylist=Cheyenne#book">Book with Cheyenne</a></article><article class="sty"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>D</b></div><h3>Delaney</h3><p class="spec">Color · Styling</p><p class="ph-note">Specialty placeholder</p><a class="btn btn-dark btn-sm" href="stylists.html?stylist=Delaney#book">Book with Delaney</a></article><article class="sty"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>C</b></div><h3>Courtney</h3><p class="spec">Cuts · Styling</p><p class="ph-note">Specialty placeholder</p><a class="btn btn-dark btn-sm" href="stylists.html?stylist=Courtney#book">Book with Courtney</a></article><article class="sty"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>B</b></div><h3>Brooke</h3><p class="spec">Color · Lashes</p><p class="ph-note">Specialty placeholder</p><a class="btn btn-dark btn-sm" href="stylists.html?stylist=Brooke#book">Book with Brooke</a></article><article class="sty"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>J</b></div><h3>Jessica</h3><p class="spec">Cuts · Waxing</p><p class="ph-note">Specialty placeholder</p><a class="btn btn-dark btn-sm" href="stylists.html?stylist=Jessica#book">Book with Jessica</a></article><article class="sty team"><div class="av"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12"/><path d="M8 64c0-14 10-24 24-24s24 10 24 24z"/></svg><b>+</b></div><h3>Join our team</h3><p class="spec">Owner · Stylist</p><p class="ph-note">Placeholder card</p><a class="btn btn-line btn-sm" href="tel:+12706921700">Call the salon</a></article></div></div></section>
+<section class="alt" id="book"><div class="wrap book">
+<div><div class="rule"></div><p class="eyebrow">Booking</p><h2>Request an appointment</h2><p class="lede">Fill out the form and tap send. It opens a text message to the salon with your details filled in, and the salon will get back to you to confirm.</p>
+<p class="lede">Prefer to talk? Call <a href="tel:+12706921700">(270) 692-1700</a>.</p>
+<div class="box" style="background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin-top:10px"><strong>Hours</strong><br>Mon–Sat · call to confirm hours<br>Sunday closed</div></div>
+<form id="form" novalidate>
+<div class="picked" id="picked"></div>
+<div class="f">
+<div><label for="f-sty">Stylist</label><select id="f-sty"><option value="">No preference</option><option>Cheyenne</option><option>Delaney</option><option>Courtney</option><option>Brooke</option><option>Jessica</option></select></div>
+<div class="row2"><div><label for="f-name">Your name</label><input id="f-name" autocomplete="name" required></div>
+<div><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel" required></div></div>
+<div><label for="f-svc">Service</label><select id="f-svc"><option value="">Choose a service</option><option>Haircut</option><option>Color</option><option>Styling</option><option>Treatment</option><option>Eyelash services</option><option>Waxing</option><option>Kids' cut</option><option>Other</option></select></div>
+<div class="row2"><div><label for="f-date">Preferred date</label><input id="f-date" type="date"></div>
+<div><label for="f-time">Preferred time</label><input id="f-time" type="time"></div></div>
+<div><label for="f-msg">Notes</label><textarea id="f-msg" placeholder="Anything your stylist should know"></textarea></div>
+</div>
+<button class="btn btn-dark" type="submit">Send booking request</button>
+<p class="fine">Opens your messaging app with a text to (270) 692-1700.</p>
+<div class="fb" id="fb">Your text should have opened. If it didn't, <a class="go" href="sms:+12706921700">tap here to text the salon</a>, <a class="copy" href="#">copy the details</a>, or call <a href="tel:+12706921700">(270) 692-1700</a>.</div>
+</form></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><img class="logo-f" src="assets/img/logo.png" alt="Be Known Salon" width="394" height="182"><p>Hair salon in Lebanon, Kentucky.</p></div>
+<div><h3>Visit</h3><p>116 Cemetery Rd<br>Lebanon, KY 40033<br><a href="tel:+12706921700">(270) 692-1700</a></p><p>Mon–Sat · call to confirm hours<br>Sunday closed</p></div>
+<div><h3>Pages</h3><div class="fnav" style="justify-content:inherit"><a href="index.html">Home</a><a href="services.html">Services</a><a href="stylists.html">Stylists</a><a href="products.html">Products</a><a href="https://facebook.com/1392960487613356" target="_blank" rel="noopener">Facebook</a></div></div>
+</div><div class="demo">Demo by Forge Point Creative</div></div></footer>
+<div class="bar" aria-label="Quick actions">
+<a href="tel:+12706921700"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call</a>
+<a class="mid" href="stylists.html#book">Book</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Be+Known+Salon+116+Cemetery+Rd+Lebanon+KY+40033" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Directions</a>
+</div>
+<script src="assets/js/main.js"><\/script>
+</body></html>
