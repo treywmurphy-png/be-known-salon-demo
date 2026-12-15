@@ -103,7 +103,7 @@ form .btn{width:100%;margin-top:20px;border:0}
 .band{background:var(--esp);color:var(--cream);text-align:center}.band .eyebrow{color:#d8bfae}.band .lede{color:#e6dbd2}
 /* footer */
 footer{background:#1b1715;color:#cdbfb5;padding:48px 0 34px;font-size:.9rem}
-footer .logo-f{height:64px;filter:invert(1) brightness(1.6);margin:0 auto 18px}
+footer .logo-f{height:auto;width:min(240px,62vw);margin:0 auto 18px}
 footer .cols{display:grid;gap:22px;text-align:center}
 footer a{text-decoration:none}footer h3{color:var(--cream);font-size:1.2rem}
 .fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
